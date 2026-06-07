@@ -13,7 +13,7 @@ const Navbar = () => {
   const handleSignOut = async () => {
     await authClient.signOut();
   };
- 
+
   return (
   <div className="bg-white py-3">
       <nav className="flex items-center justify-between max-w-7xl mx-auto">
